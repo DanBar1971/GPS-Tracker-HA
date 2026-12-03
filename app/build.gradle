@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'pt.ha.gpstracker'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'pt.ha.gpstracker.smarteco'
+        minSdk 26
+        targetSdk 36
+        versionCode 20000
+        versionName '2.0.0-alpha1'
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    implementation 'com.google.android.gms:play-services-location:21.4.0'
+}
